@@ -1,10 +1,10 @@
 namespace aespinalesS7.Models;
 
+// CAMBIAR 'internal' POR 'public'
 public class Estudiante
 {
-    public int Codigo { get; set; }
-    public string Nombre { get; set; }
-    public string Apellido { get; set; }
-    public int Edad { get; set; }
-
+    public int codigo { get; set; }
+    public string nombre { get; set; }
+    public string apellido { get; set; }
+    public int edad { get; set; }
 }
